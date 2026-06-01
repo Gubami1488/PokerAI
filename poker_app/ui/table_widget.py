@@ -775,6 +775,11 @@ class PokerTableWindow(QMainWindow):
             self.log_panel.append(f"{name}{hand_str}: {result} {abs(p)}", color)
         state = self.engine.current_state
         self.update_ui(state, -1)
+        QTimer.singleShot(4000, self.restart)
+
+    def restart(self):
+        """Запускает следующую раздачу."""
+        self.start_new_game()
 
     def keyPressEvent(self, event):
         if event.key() == Qt.Key.Key_F11:

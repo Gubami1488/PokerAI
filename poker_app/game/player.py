@@ -1,6 +1,6 @@
 # README: Этот модуль описывает игрока-человека и его взаимодействие с консолью/UI.
 
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Tuple
 
 class HumanPlayer:
     """
