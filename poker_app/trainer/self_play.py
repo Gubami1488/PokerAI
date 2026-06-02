@@ -16,7 +16,7 @@ from rlcard.utils import set_seed, tournament, Logger, reorganize
 
 def train(args):
     # Создаем среду
-    env = rlcard.make('no-limit-holdem', config={'num_players': 6, 'seed': args.seed})
+    env = rlcard.make('no-limit-holdem', config={'game_num_players': 6, 'seed': args.seed})
     
     # Инициализируем агента (Ученик)
     agent = DQNAgent(
